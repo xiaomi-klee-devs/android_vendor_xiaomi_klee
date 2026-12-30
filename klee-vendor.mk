@@ -605,7 +605,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/klee/proprietary/vendor/etc/init/android.hardware.gatekeeper-service.mitee.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper-service.mitee.rc \
     vendor/xiaomi/klee/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
     vendor/xiaomi/klee/proprietary/vendor/etc/init/android.hardware.graphics.composer@3.3-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@3.3-service.rc \
-    vendor/xiaomi/klee/proprietary/vendor/etc/init/android.hardware.identity@5.0-service.mitee.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.identity@5.0-service.mitee.rc \
     vendor/xiaomi/klee/proprietary/vendor/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc \
     vendor/xiaomi/klee/proprietary/vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc \
     vendor/xiaomi/klee/proprietary/vendor/etc/init/android.hardware.security.keymint.mitee@3.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint.mitee@3.0-service.rc \
@@ -735,7 +734,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/klee/proprietary/vendor/etc/nnapi_powerhal.json:$(TARGET_COPY_OUT_VENDOR)/etc/nnapi_powerhal.json \
     vendor/xiaomi/klee/proprietary/vendor/etc/p10_36_02_0a_dsc_vdo_dbi.bin:$(TARGET_COPY_OUT_VENDOR)/etc/p10_36_02_0a_dsc_vdo_dbi.bin \
     vendor/xiaomi/klee/proprietary/vendor/etc/p10_42_02_0b_dsc_vdo_dbi.bin:$(TARGET_COPY_OUT_VENDOR)/etc/p10_42_02_0b_dsc_vdo_dbi.bin \
-    vendor/xiaomi/klee/proprietary/vendor/etc/permissions/android.hardware.identity_credential.mitee.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.identity_credential.mitee.xml \
     vendor/xiaomi/klee/proprietary/vendor/etc/permissions/camera_extensions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/camera_extensions.xml \
     vendor/xiaomi/klee/proprietary/vendor/etc/permissions/com.mediatek.hardware.vow.gva.tflite.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/com.mediatek.hardware.vow.gva.tflite.xml \
     vendor/xiaomi/klee/proprietary/vendor/etc/permissions/com.mediatek.hardware.vow.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/com.mediatek.hardware.vow.xml \
@@ -1469,6 +1467,7 @@ PRODUCT_PACKAGES += \
     libmvpuop25_mtk_nn \
     libmvpuop_mtk_cv \
     libmvpuop_mtk_nn \
+    libnbaio_mono_prebuilt \
     libneuroeara \
     libneuron_graph_delegate.mtk-vendor \
     libnir_neon_driver_ndk.mtk.vndk \
@@ -1511,6 +1510,7 @@ PRODUCT_PACKAGES += \
     libsysenv \
     libteecli \
     libtflite_mtk-vendor \
+    libtflite_prebuilt \
     libtranslator_mapi_v3.0 \
     libtranslator_mdmi_v2.8.2 \
     libtranslator_utils \
@@ -1546,6 +1546,14 @@ PRODUCT_PACKAGES += \
     libxlog \
     arm.graphics-V5-ndk \
     arm.mali.platform-V2-ndk \
+    chagallov13bultra_mipi_raw_IdxMgr \
+    chagallov13bultra_mipi_raw_tuning \
+    chagallovx8000wide_mipi_raw_IdxMgr \
+    chagallovx8000wide_mipi_raw_tuning \
+    chagalls5kjn5tele_mipi_raw_IdxMgr \
+    chagalls5kjn5tele_mipi_raw_tuning \
+    chagalls5kkdsfront_mipi_raw_IdxMgr \
+    chagalls5kkdsfront_mipi_raw_tuning \
     goyaov13bultra_mipi_raw_IdxMgr \
     goyaov13bultra_mipi_raw_tuning \
     goyaovx8000wide_mipi_raw_IdxMgr \
@@ -2042,7 +2050,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq_aidl-V7-ndk \
     vendor.mediatek.hardware.rcs-V1-ndk \
     vendor.mediatek.hardware.rcs@2.0 \
-    vendor.mediatek.hardware.videotelephony-V1-ndk_vendor \
+    vendor.mediatek.hardware.videotelephony-V1-ndk-vendor \
     vendor.xiaomi.hardware.aidl.intentaware-V1-impl \
     vendor.xiaomi.hardware.aidl.intentaware-V1-ndk \
     vendor.xiaomi.hardware.aidl.mtdservice-V1-ndk \
@@ -2060,7 +2068,7 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.camera.mivimessage-V1-ndk \
     vendor.xiaomi.hardware.camera.synthetic-V1-ndk \
     vendor.xiaomi.hardware.camera.synthetic-impl \
-    vendor.xiaomi.hardware.display.mihwcextension-V1-ndk \
+    vendor.xiaomi.hardware.display.mihwcextension-V2-ndk \
     vendor.xiaomi.hardware.fx.tunnel-V1-ndk \
     vendor.xiaomi.hardware.mfidoca-V1-ndk \
     vendor.xiaomi.hardware.misys.core-V1-ndk \
@@ -2071,12 +2079,10 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.sensor.citsensorservice-V1-ndk \
     vpp_hdrmeta_handler_plugin \
     xiaomi.system.hypsys.common-V1-ndk \
-    libapuwareapusys.mtk \
+    libaed \
     libapuwareapusys_v2.mtk \
     libapuwarehmp.mtk \
-    libapuwareutils.mtk \
     libapuwareutils_v2.mtk \
-    libapuwarexrp.mtk \
     libapuwarexrp_v2.mtk \
     libarmnn_ndk.mtk \
     libcmdl_ndk.mtk \
@@ -2109,7 +2115,6 @@ PRODUCT_PACKAGES += \
     libmvpuop25_mtk_nn.mtk \
     libmvpuop_mtk_cv.mtk \
     libmvpuop_mtk_nn.mtk \
-    libneuron_graph_delegate.mtk \
     libneuronusdk_adapter.mtk \
     libnir_neon_driver_ndk.mtk \
     libsignal \
@@ -2120,15 +2125,12 @@ PRODUCT_PACKAGES += \
     libvcodec_capenc \
     libvt_avsync \
     vendor.mediatek.hardware.apuware.apusys-V5-ndk \
-    vendor.mediatek.hardware.apuware.apusys@1.0 \
     vendor.mediatek.hardware.apuware.apusys@2.0 \
     vendor.mediatek.hardware.apuware.apusys@2.1 \
     vendor.mediatek.hardware.apuware.hmp@1.0 \
     vendor.mediatek.hardware.apuware.utils-V1-ndk \
-    vendor.mediatek.hardware.apuware.utils@1.0 \
     vendor.mediatek.hardware.apuware.utils@2.0 \
     vendor.mediatek.hardware.apuware.xrp-V1-ndk \
-    vendor.mediatek.hardware.apuware.xrp@1.0 \
     vendor.mediatek.hardware.apuware.xrp@2.0 \
     vendor.mediatek.hardware.videotelephony-V1-ndk \
     vendor.mediatek.hardware.videotelephony@1.0 \
@@ -2286,7 +2288,7 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.framemaster-V1-ndk \
     vendor.xiaomi.hardware.idmanager-V1-ndk \
     vendor.xiaomi.hardware.mediaeventgatherservice-V1-ndk \
-    com.google.android.widevine.nonupdatable \
+    com.google.android.widevine.lazy \
     HotwordEnrollmentXGoogleRISCV_WIDEBAND \
     HotwordEnrollmentYGoogleRISCV_WIDEBAND \
     ImsService \
@@ -2304,7 +2306,6 @@ PRODUCT_PACKAGES += \
     android.hardware.audio.effect.service-aidl.xml \
     android.hardware.audio.service-aidl.mediatek.xml \
     android.hardware.gatekeeper-service.mitee.xml \
-    android.hardware.identity@5.0-service.mitee.xml \
     android.hardware.neuralnetworks-shim-service-mtk.xml \
     android.hardware.security.keymint-service.mitee.xml \
     android.hardware.security.secureclock-service.mitee.xml \
@@ -2350,7 +2351,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper-service.mitee \
     android.hardware.gnss-service.mediatek \
     android.hardware.graphics.composer@3.3-service \
-    android.hardware.identity-service.mitee@5.0 \
     android.hardware.neuralnetworks-shim-service-mtk \
     android.hardware.secure_element@1.2-service-mediatek \
     android.hardware.security.keymint@3.0-service.mitee \
@@ -2453,6 +2453,14 @@ PRODUCT_PACKAGES += \
     vendor_lib64_hw_vulkan_mali_so \
     vendor_lib64_arm_graphics-V5-ndk_so \
     vendor_lib64_arm_mali_platform-V2-ndk_so \
+    vendor_lib64_chagallov13bultra_mipi_raw_IdxMgr_so \
+    vendor_lib64_chagallov13bultra_mipi_raw_tuning_so \
+    vendor_lib64_chagallovx8000wide_mipi_raw_IdxMgr_so \
+    vendor_lib64_chagallovx8000wide_mipi_raw_tuning_so \
+    vendor_lib64_chagalls5kjn5tele_mipi_raw_IdxMgr_so \
+    vendor_lib64_chagalls5kjn5tele_mipi_raw_tuning_so \
+    vendor_lib64_chagalls5kkdsfront_mipi_raw_IdxMgr_so \
+    vendor_lib64_chagalls5kkdsfront_mipi_raw_tuning_so \
     vendor_lib64_goyaov13bultra_mipi_raw_IdxMgr_so \
     vendor_lib64_goyaov13bultra_mipi_raw_tuning_so \
     vendor_lib64_goyaovx8000wide_mipi_raw_IdxMgr_so \

@@ -33,7 +33,7 @@ cc_prebuilt_library_shared {
                 "libfmq",
                 "libbinder_ndk",
                 "libdmabufheap",
-                "vendor.mediatek.hardware.apuware.apusys-V5-ndk",
+                "vendor.mediatek.hardware.apuware.apusys-V5-ndk-vendor",
                 "libc++",
                 "libc",
                 "libm",
@@ -68,7 +68,7 @@ cc_prebuilt_library_shared {
                 "libdmabufheap",
                 "libgralloc_extra",
                 "libnativewindow",
-                "vendor.mediatek.hardware.apuware.utils-V1-ndk",
+                "vendor.mediatek.hardware.apuware.utils-V1-ndk-vendor",
                 "libc++",
                 "libc",
                 "libm",
@@ -133,7 +133,7 @@ cc_prebuilt_library_shared {
                 "libbinder_ndk",
                 "libcutils",
                 "libfmq",
-                "libnbaio_mono",
+                "libnbaio_mono_prebuilt",
                 "libtinyalsav2",
                 "libutils",
                 "libxml2",
@@ -241,8 +241,8 @@ cc_prebuilt_library_shared {
                 "libbase",
                 "liblog",
                 "libcodec2",
-                "libcodec2_hal_common",
-                "libcodec2_vndk",
+                "libcodec2_hal_common_prebuilt",
+                "libcodec2_vndk_prebuilt",
                 "libutils",
                 "android.hardware.media.c2@1.0",
                 "libcodec2_hidl@1.0",
@@ -282,17 +282,17 @@ cc_prebuilt_library_shared {
                 "libstagefright_aidl_bufferpool2",
                 "server_configurable_flags",
                 "libaconfig_storage_read_api_cc",
-                "libcodec2_hal_common",
+                "libcodec2_hal_common_prebuilt",
                 "android.hardware.media.c2@1.0",
                 "libcodec2_hidl@1.0",
-                "libcodec2_soft_common",
+                "libcodec2_soft_common_prebuilt",
                 "libcutils",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
                 "libbase",
                 "liblog",
                 "libcodec2",
-                "libcodec2_vndk",
+                "libcodec2_vndk_prebuilt",
                 "libutils",
                 "libEGL",
                 "libGLESv3",
@@ -335,17 +335,17 @@ cc_prebuilt_library_shared {
                 "libstagefright_aidl_bufferpool2",
                 "server_configurable_flags",
                 "libaconfig_storage_read_api_cc",
-                "libcodec2_hal_common",
+                "libcodec2_hal_common_prebuilt",
                 "android.hardware.media.c2@1.0",
                 "libcodec2_hidl@1.0",
-                "libcodec2_soft_common",
+                "libcodec2_soft_common_prebuilt",
                 "libcutils",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
                 "libbase",
                 "liblog",
                 "libcodec2",
-                "libcodec2_vndk",
+                "libcodec2_vndk_prebuilt",
                 "libutils",
                 "libEGL",
                 "libGLESv3",
@@ -384,8 +384,8 @@ cc_prebuilt_library_shared {
                 "libaconfig_storage_read_api_cc",
                 "libbase",
                 "libcodec2",
-                "libcodec2_hal_common",
-                "libcodec2_vndk",
+                "libcodec2_hal_common_prebuilt",
+                "libcodec2_vndk_prebuilt",
                 "libutils",
                 "android.hardware.media.c2@1.0",
                 "libcodec2_hidl@1.0",
@@ -1428,7 +1428,7 @@ cc_prebuilt_library_shared {
                 "libvndksupport",
                 "libclient2slpi.notifier",
                 "libHardwareBacklightcore",
-                "vendor.xiaomi.hardware.display.mihwcextension-V1-ndk",
+                "vendor.xiaomi.hardware.display.mihwcextension-V2-ndk",
                 "libdfintf",
                 "vendor.xiaomi.hardware.displayfeature@1.0",
                 "vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk",
@@ -2284,7 +2284,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbinder_ndk",
                 "libfmq",
-                "vendor.mediatek.hardware.videotelephony-V1-ndk",
+                "vendor.mediatek.hardware.videotelephony-V1-ndk-vendor",
                 "libc",
                 "libutils",
                 "libcutils",
@@ -2702,7 +2702,6 @@ cc_prebuilt_library_shared {
                 "libnativewindow",
                 "libz",
                 "libm",
-                "libc++_shared",
                 "libdl",
                 "libc",
             ],
@@ -3067,10 +3066,10 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libdl",
+                "libm",
                 "liblog",
                 "libaaa_toneutil",
                 "libSQLiteModule_VER_ALL",
-                "libm",
                 "libc",
             ],
         },
@@ -5237,14 +5236,14 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_mtk_c2store.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common",
+                "libcodec2_soft_common_prebuilt",
                 "libcutils",
                 "liblog",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
                 "libbase",
                 "libcodec2",
-                "libcodec2_vndk",
+                "libcodec2_vndk_prebuilt",
                 "libutils",
                 "libion",
                 "libion_mtk",
@@ -5300,15 +5299,15 @@ cc_prebuilt_library_shared {
                 "libstagefright_aidl_bufferpool2",
                 "libcodec2_fsr",
                 "libpqparamparser",
-                "libcodec2_hal_common",
-                "libcodec2_soft_common",
+                "libcodec2_hal_common_prebuilt",
+                "libcodec2_soft_common_prebuilt",
                 "libcutils",
                 "liblog",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
                 "libbase",
                 "libcodec2",
-                "libcodec2_vndk",
+                "libcodec2_vndk_prebuilt",
                 "libutils",
                 "libion",
                 "libdmabufheap",
@@ -5318,7 +5317,6 @@ cc_prebuilt_library_shared {
                 "libcodec2_vpp_mi_plugin",
                 "libcodec2_vpp_rs_plugin",
                 "libcodec2_vpp_ve_plugin",
-                "libcodec2_vpp_frc_plugin",
                 "libmisight",
                 "libc++",
                 "libc",
@@ -5372,15 +5370,15 @@ cc_prebuilt_library_shared {
                 "libstagefright_aidl_bufferpool2",
                 "libcodec2_fsr",
                 "libpqparamparser",
-                "libcodec2_hal_common",
-                "libcodec2_soft_common",
+                "libcodec2_hal_common_prebuilt",
+                "libcodec2_soft_common_prebuilt",
                 "libcutils",
                 "liblog",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
                 "libbase",
                 "libcodec2",
-                "libcodec2_vndk",
+                "libcodec2_vndk_prebuilt",
                 "libutils",
                 "libion",
                 "libdmabufheap",
@@ -5604,8 +5602,8 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libcodec2",
-                "libcodec2_soft_common",
-                "libcodec2_vndk",
+                "libcodec2_soft_common_prebuilt",
+                "libcodec2_vndk_prebuilt",
                 "libgralloc_extra",
                 "libnativewindow",
                 "libsfplugin_ccodec_utils",
@@ -5656,8 +5654,8 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libcodec2",
-                "libcodec2_soft_common",
-                "libcodec2_vndk",
+                "libcodec2_soft_common_prebuilt",
+                "libcodec2_vndk_prebuilt",
                 "libcutils",
                 "libgralloc_extra",
                 "libnativewindow",
@@ -5707,11 +5705,11 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_vpp_fa_plugin.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common",
+                "libcodec2_soft_common_prebuilt",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
                 "libcodec2",
-                "libcodec2_vndk",
+                "libcodec2_vndk_prebuilt",
                 "libgralloc_extra",
                 "libdmabufheap",
                 "liblog",
@@ -5742,11 +5740,11 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_vpp_frc_plugin.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common",
+                "libcodec2_soft_common_prebuilt",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
                 "libcodec2",
-                "libcodec2_vndk",
+                "libcodec2_vndk_prebuilt",
                 "libgralloc_extra",
                 "libdmabufheap",
                 "liblog",
@@ -5779,11 +5777,11 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_vpp_mi_plugin.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common",
+                "libcodec2_soft_common_prebuilt",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
                 "libcodec2",
-                "libcodec2_vndk",
+                "libcodec2_vndk_prebuilt",
                 "libgralloc_extra",
                 "libdmabufheap",
                 "liblog",
@@ -5814,11 +5812,11 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_vpp_qt_plugin.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common",
+                "libcodec2_soft_common_prebuilt",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
                 "libcodec2",
-                "libcodec2_vndk",
+                "libcodec2_vndk_prebuilt",
                 "libgralloc_extra",
                 "libdmabufheap",
                 "liblog",
@@ -5849,11 +5847,11 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_vpp_rs_plugin.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common",
+                "libcodec2_soft_common_prebuilt",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
                 "libcodec2",
-                "libcodec2_vndk",
+                "libcodec2_vndk_prebuilt",
                 "libgralloc_extra",
                 "libdmabufheap",
                 "liblog",
@@ -5884,11 +5882,11 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_vpp_ve_plugin.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common",
+                "libcodec2_soft_common_prebuilt",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
                 "libcodec2",
-                "libcodec2_vndk",
+                "libcodec2_vndk_prebuilt",
                 "libgralloc_extra",
                 "libdmabufheap",
                 "liblog",
@@ -6717,10 +6715,12 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcustom_nvram.so",
             ],
             shared_libs: [
+                "libcutils",
                 "liblog",
-                "libdl",
+                "libc++",
                 "libc",
                 "libm",
+                "libdl",
             ],
         },
     },
@@ -7049,7 +7049,7 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "libnativewindow",
                 "libdolbyeglcore",
-                "libcodec2_vndk",
+                "libcodec2_vndk_prebuilt",
                 "libcodec2",
                 "libc++",
                 "libc",
@@ -11268,6 +11268,34 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libnbaio_mono_prebuilt",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libnbaio_mono_prebuilt.so",
+            ],
+            shared_libs: [
+                "libaudioutils",
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libneuroeara",
     owner: "xiaomi",
     strip: {
@@ -12493,6 +12521,33 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libtflite_prebuilt",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libtflite_prebuilt.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libflatbuffers-cpp",
+                "libruy",
+                "libtextclassifier_hash",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libtranslator_mapi_v3.0",
     owner: "xiaomi",
     strip: {
@@ -12625,6 +12680,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libudf.so",
             ],
             shared_libs: [
+                "libudf_shim",
                 "liblog",
                 "libbase",
                 "libunwindstack",
@@ -13464,6 +13520,226 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "chagallov13bultra_mipi_raw_IdxMgr",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/mt6899/chagallov13bultra_mipi_raw_IdxMgr.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "mt6899",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "chagallov13bultra_mipi_raw_tuning",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/mt6899/chagallov13bultra_mipi_raw_tuning.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libmtkcam_ulog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "mt6899",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "chagallovx8000wide_mipi_raw_IdxMgr",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/mt6899/chagallovx8000wide_mipi_raw_IdxMgr.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "mt6899",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "chagallovx8000wide_mipi_raw_tuning",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/mt6899/chagallovx8000wide_mipi_raw_tuning.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libmtkcam_ulog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "mt6899",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "chagalls5kjn5tele_mipi_raw_IdxMgr",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/mt6899/chagalls5kjn5tele_mipi_raw_IdxMgr.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "mt6899",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "chagalls5kjn5tele_mipi_raw_tuning",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/mt6899/chagalls5kjn5tele_mipi_raw_tuning.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libmtkcam_ulog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "mt6899",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "chagalls5kkdsfront_mipi_raw_IdxMgr",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/mt6899/chagalls5kkdsfront_mipi_raw_IdxMgr.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "mt6899",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "chagalls5kkdsfront_mipi_raw_tuning",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/mt6899/chagalls5kkdsfront_mipi_raw_tuning.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libmtkcam_ulog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "mt6899",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "goyaov13bultra_mipi_raw_IdxMgr",
     owner: "xiaomi",
     strip: {
@@ -14191,9 +14467,9 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libdl",
+                "libm",
                 "liblog",
                 "libSQLiteModule_VER_ALL",
-                "libm",
                 "libc",
             ],
         },
@@ -14310,9 +14586,9 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libdl",
+                "libm",
                 "liblog",
                 "libSQLiteModule_VER_ALL",
-                "libm",
                 "libc",
             ],
         },
@@ -15182,10 +15458,10 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libdl",
+                "libm",
                 "liblog",
                 "libaaa_toneutil",
                 "libSQLiteModule_VER_ALL",
-                "libm",
                 "libc",
             ],
         },
@@ -15234,10 +15510,10 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libdl",
+                "libm",
                 "liblog",
                 "libaaa_toneutil",
                 "libSQLiteModule_VER_ALL",
-                "libm",
                 "libc",
             ],
         },
@@ -15261,9 +15537,9 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libdl",
+                "libm",
                 "liblog",
                 "libSQLiteModule_VER_ALL",
-                "libm",
                 "libc",
             ],
         },
@@ -19547,6 +19823,10 @@ cc_prebuilt_library_shared {
                 "kleeimx882wide_mipi_raw_IdxMgr",
                 "kleeimx882wide_mipi_raw_2_IdxMgr",
                 "kleeimx882wide_mipi_raw_3_IdxMgr",
+                "chagallovx8000wide_mipi_raw_IdxMgr",
+                "chagalls5kkdsfront_mipi_raw_IdxMgr",
+                "chagallov13bultra_mipi_raw_IdxMgr",
+                "chagalls5kjn5tele_mipi_raw_IdxMgr",
                 "mtk000_mipi_raw_IdxMgr",
                 "libc++",
                 "libc",
@@ -19669,6 +19949,10 @@ cc_prebuilt_library_shared {
                 "kleeimx882wide_mipi_raw_IdxMgr",
                 "kleeimx882wide_mipi_raw_2_IdxMgr",
                 "kleeimx882wide_mipi_raw_3_IdxMgr",
+                "chagallovx8000wide_mipi_raw_IdxMgr",
+                "chagalls5kkdsfront_mipi_raw_IdxMgr",
+                "chagallov13bultra_mipi_raw_IdxMgr",
+                "chagalls5kjn5tele_mipi_raw_IdxMgr",
                 "mtk000_mipi_raw_IdxMgr",
                 "libmtkcam_modulehelper",
                 "libmtkcam.debugwrapper",
@@ -30537,7 +30821,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.videotelephony-V1-ndk_vendor",
+    name: "vendor.mediatek.hardware.videotelephony-V1-ndk-vendor",
     stem: "vendor.mediatek.hardware.videotelephony-V1-ndk",
     owner: "xiaomi",
     strip: {
@@ -31055,7 +31339,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.xiaomi.hardware.display.mihwcextension-V1-ndk",
+    name: "vendor.xiaomi.hardware.display.mihwcextension-V2-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -31063,7 +31347,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.xiaomi.hardware.display.mihwcextension-V1-ndk.so",
+                "proprietary/vendor/lib64/vendor.xiaomi.hardware.display.mihwcextension-V2-ndk.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -31355,7 +31639,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libapuwareapusys.mtk",
+    name: "libaed",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -31363,23 +31647,19 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/system_ext/lib64/libapuwareapusys.mtk.so",
+                "proprietary/system_ext/lib64/libaed.so",
             ],
             shared_libs: [
-                "liblog",
-                "libion",
-                "libutils",
                 "libcutils",
-                "libhidlbase",
-                "libfmq",
-                "vendor.mediatek.hardware.apuware.apusys@1.0",
-                "android.hidl.allocator@1.0",
-                "android.hidl.memory@1.0",
-                "libhidlmemory",
-                "libc++",
+                "libselinux",
+                "libbase",
+                "libunwindstack",
+                "liblog",
+                "libz",
                 "libc",
-                "libm",
                 "libdl",
+                "libm",
+                "libc++",
             ],
         },
     },
@@ -31401,12 +31681,10 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
-                "libion",
                 "libutils",
                 "libcutils",
                 "libhidlbase",
                 "libbinder_ndk",
-                "libandroid",
                 "libfmq",
                 "vendor.mediatek.hardware.apuware.apusys@2.0",
                 "vendor.mediatek.hardware.apuware.apusys@2.1",
@@ -31441,7 +31719,6 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
-                "libion",
                 "libutils",
                 "libcutils",
                 "libhidlbase",
@@ -31449,36 +31726,6 @@ cc_prebuilt_library_shared {
                 "android.hidl.allocator@1.0",
                 "android.hidl.memory@1.0",
                 "libhidlmemory",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libapuwareutils.mtk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/libapuwareutils.mtk.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libion",
-                "libutils",
-                "libcutils",
-                "libhidlbase",
-                "vendor.mediatek.hardware.apuware.utils@1.0",
                 "libc++",
                 "libc",
                 "libm",
@@ -31505,7 +31752,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbinder_ndk",
                 "liblog",
-                "libion",
                 "libutils",
                 "libcutils",
                 "libhidlbase",
@@ -31515,40 +31761,6 @@ cc_prebuilt_library_shared {
                 "android.hidl.memory@1.0",
                 "libhidlmemory",
                 "android.hidl.allocator@1.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libapuwarexrp.mtk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/libapuwarexrp.mtk.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libion",
-                "libutils",
-                "libcutils",
-                "libhidlbase",
-                "libfmq",
-                "vendor.mediatek.hardware.apuware.xrp@1.0",
-                "android.hidl.allocator@1.0",
-                "android.hidl.memory@1.0",
-                "libhidlmemory",
                 "libc++",
                 "libc",
                 "libm",
@@ -31574,12 +31786,10 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
-                "libion",
                 "libutils",
                 "libcutils",
                 "libhidlbase",
                 "libbinder_ndk",
-                "libandroid",
                 "libfmq",
                 "vendor.mediatek.hardware.apuware.xrp@2.0",
                 "vendor.mediatek.hardware.apuware.xrp-V1-ndk",
@@ -31825,11 +32035,9 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libmtk_vt_service.so",
             ],
             shared_libs: [
-                "libandroid_runtime",
                 "libbinder",
                 "libutils",
                 "libcutils",
-                "libnativehelper",
                 "libui",
                 "libgui",
                 "libmedia",
@@ -31913,9 +32121,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbase",
                 "liblog",
-                "libion",
                 "libcutils",
-                "libcrypto",
                 "libmvpu_clc_mvpu_elf.mtk",
                 "libc++",
                 "libc",
@@ -31943,7 +32149,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbase",
                 "liblog",
-                "libion",
                 "libcutils",
                 "libmvpu_clc_14_mvpu_elf_25.mtk",
                 "libc++",
@@ -32020,6 +32225,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libcutils",
+                "libaed",
                 "libc++",
                 "libc",
                 "libm",
@@ -32045,7 +32251,6 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libbase",
-                "libion",
                 "liblog",
                 "libcutils",
                 "libapuwareapusys_v2.mtk",
@@ -32279,7 +32484,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbase",
                 "liblog",
-                "libion",
                 "libcutils",
                 "libmvpu_cic_ci_compiler.mtk",
                 "libmvpu_pattern.mtk",
@@ -32400,7 +32604,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbase",
                 "liblog",
-                "libion",
                 "libcutils",
                 "libmvpu_cic_ci_compiler.mtk",
                 "libmvpu_pattern_pub.mtk",
@@ -32516,36 +32719,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libneuron_graph_delegate.mtk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/libneuron_graph_delegate.mtk.so",
-            ],
-            shared_libs: [
-                "libnativewindow",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libhidlbase",
-                "vendor.mediatek.hardware.apuware.utils@2.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libneuronusdk_adapter.mtk",
     owner: "xiaomi",
     strip: {
@@ -32634,6 +32807,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libsink-mtk.so",
             ],
             shared_libs: [
+                "libstagefright_surface_utils",
                 "libaudioclient_shim",
                 "libbinder",
                 "libcutils",
@@ -32750,6 +32924,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libion",
                 "android.hardware.graphics.bufferqueue@2.0",
+                "aconfig_libgui_flags_c_lib",
                 "libc++",
                 "libc",
                 "libm",
@@ -32830,34 +33005,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbinder_ndk",
                 "android.hardware.common-V2-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.apuware.apusys@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/vendor.mediatek.hardware.apuware.apusys@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
                 "libc++",
                 "libc",
                 "libm",
@@ -32982,34 +33129,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.apuware.utils@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/vendor.mediatek.hardware.apuware.utils@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.mediatek.hardware.apuware.utils@2.0",
     owner: "xiaomi",
     strip: {
@@ -33051,34 +33170,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbinder_ndk",
                 "android.hardware.common-V2-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.apuware.xrp@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/vendor.mediatek.hardware.apuware.xrp@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
                 "libc++",
                 "libc",
                 "libm",
@@ -36204,7 +36295,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
-                "libtflite",
+                "libtflite_prebuilt",
                 "libutils",
                 "libc++",
                 "libc",
@@ -38250,10 +38341,10 @@ cc_prebuilt_library_shared {
 }
 
 prebuilt_apex {
-    name: "com.google.android.widevine.nonupdatable",
+    name: "com.google.android.widevine.lazy",
     owner: "xiaomi",
-    src: "proprietary/vendor/apex/com.google.android.widevine.nonupdatable.apex",
-    filename: "com.google.android.widevine.nonupdatable.apex",
+    src: "proprietary/vendor/apex/com.google.android.widevine.lazy.apex",
+    filename: "com.google.android.widevine.lazy.apex",
     soc_specific: true,
 }
 
@@ -38427,15 +38518,6 @@ prebuilt_etc_xml {
     name: "android.hardware.gatekeeper-service.mitee.xml",
     owner: "xiaomi",
     src: "proprietary/vendor/etc/vintf/manifest/android.hardware.gatekeeper-service.mitee.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.identity@5.0-service.mitee.xml",
-    owner: "xiaomi",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.identity@5.0-service.mitee.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -38729,10 +38811,10 @@ cc_prebuilt_binary {
                 "proprietary/system/bin/spkcal",
             ],
             shared_libs: [
-                "libaudiobase",
                 "liblog",
                 "libutils",
                 "libaudioclient",
+                "libaudiobase",
                 "libc++",
                 "libc",
                 "libm",
@@ -38933,7 +39015,7 @@ cc_prebuilt_binary {
                 "libutils",
                 "libbinder",
                 "libdisplayfeatureservice",
-                "libtflite",
+                "libtflite_prebuilt",
                 "libc++",
                 "libc",
                 "libm",
@@ -39025,7 +39107,7 @@ cc_prebuilt_binary {
                 "libbinder_ndk",
                 "libcutils",
                 "libfmq",
-                "libnbaio_mono",
+                "libnbaio_mono_prebuilt",
                 "libtinyalsav2",
                 "libutils",
                 "libxml2",
@@ -39143,38 +39225,8 @@ cc_prebuilt_binary {
                 "libhidlbase",
                 "liblog",
                 "libutils",
-                "vendor.xiaomi.hardware.display.mihwcextension-V1-ndk",
+                "vendor.xiaomi.hardware.display.mihwcextension-V2-ndk",
                 "android.hardware.graphics.composer3-V3-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "android.hardware.identity-service.mitee@5.0",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.identity-service.mitee@5.0",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcrypto",
-                "libbinder_ndk",
-                "libkeymaster_messages",
-                "libteecli",
                 "libc++",
                 "libc",
                 "libm",
@@ -39428,6 +39480,7 @@ cc_prebuilt_binary {
                 "libmtkconfigutils",
                 "libmipc",
                 "liblog",
+                "libnvram",
                 "libc++",
                 "libc",
                 "libm",
@@ -39573,8 +39626,8 @@ cc_prebuilt_binary {
                 "libbase",
                 "liblog",
                 "libcodec2",
-                "libcodec2_hal_common",
-                "libcodec2_vndk",
+                "libcodec2_hal_common_prebuilt",
+                "libcodec2_vndk_prebuilt",
                 "libutils",
                 "android.hardware.media.c2@1.0",
                 "libcodec2_hidl@1.0",
@@ -39869,7 +39922,7 @@ cc_prebuilt_binary {
                 "liblog",
                 "libbase",
                 "libfmq",
-                "vendor.mediatek.hardware.videotelephony-V1-ndk",
+                "vendor.mediatek.hardware.videotelephony-V1-ndk-vendor",
                 "vendor.mediatek.hardware.videotelephony-impl",
                 "libbinder_ndk",
                 "libc++",
@@ -40368,11 +40421,10 @@ cc_prebuilt_binary {
                 "proprietary/system_ext/bin/spkcal_si_o12u",
             ],
             shared_libs: [
-                "libaudiobase",
                 "libcutils",
                 "libutils",
                 "liblog",
-                "libaudioclient",
+                "libaudiobase",
                 "libbinder",
                 "libstagefright_foundation",
                 "libmedia",
@@ -40498,6 +40550,7 @@ cc_prebuilt_binary {
                 "libutils",
                 "libbase",
                 "liblog",
+                "libbinder",
                 "libbinder_ndk",
                 "libui",
                 "vendor.xiaomi.hw.touchfeature-V1-ndk-prebuilt",
@@ -40505,7 +40558,9 @@ cc_prebuilt_binary {
                 "android.hardware.sensors-V3-ndk",
                 "vendor.xiaomi.hardware.framecapturemanager-V1-ndk",
                 "libhidlbase",
+                "vendor.xiaomi.hardware.fingerprintextension-V1-ndk",
                 "libmisight",
+                "libstagefright_foundation",
                 "libc++",
                 "libc",
                 "libm",
@@ -41125,6 +41180,62 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib64/arm.mali.platform-V2-ndk.so",
     symlink_target: "/vendor/lib64/mt6899/arm.mali.platform-V2-ndk.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_chagallov13bultra_mipi_raw_IdxMgr_so",
+    soc_specific: true,
+    installed_location: "lib64/chagallov13bultra_mipi_raw_IdxMgr.so",
+    symlink_target: "/vendor/lib64/mt6899/chagallov13bultra_mipi_raw_IdxMgr.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_chagallov13bultra_mipi_raw_tuning_so",
+    soc_specific: true,
+    installed_location: "lib64/chagallov13bultra_mipi_raw_tuning.so",
+    symlink_target: "/vendor/lib64/mt6899/chagallov13bultra_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_chagallovx8000wide_mipi_raw_IdxMgr_so",
+    soc_specific: true,
+    installed_location: "lib64/chagallovx8000wide_mipi_raw_IdxMgr.so",
+    symlink_target: "/vendor/lib64/mt6899/chagallovx8000wide_mipi_raw_IdxMgr.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_chagallovx8000wide_mipi_raw_tuning_so",
+    soc_specific: true,
+    installed_location: "lib64/chagallovx8000wide_mipi_raw_tuning.so",
+    symlink_target: "/vendor/lib64/mt6899/chagallovx8000wide_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_chagalls5kjn5tele_mipi_raw_IdxMgr_so",
+    soc_specific: true,
+    installed_location: "lib64/chagalls5kjn5tele_mipi_raw_IdxMgr.so",
+    symlink_target: "/vendor/lib64/mt6899/chagalls5kjn5tele_mipi_raw_IdxMgr.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_chagalls5kjn5tele_mipi_raw_tuning_so",
+    soc_specific: true,
+    installed_location: "lib64/chagalls5kjn5tele_mipi_raw_tuning.so",
+    symlink_target: "/vendor/lib64/mt6899/chagalls5kjn5tele_mipi_raw_tuning.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_chagalls5kkdsfront_mipi_raw_IdxMgr_so",
+    soc_specific: true,
+    installed_location: "lib64/chagalls5kkdsfront_mipi_raw_IdxMgr.so",
+    symlink_target: "/vendor/lib64/mt6899/chagalls5kkdsfront_mipi_raw_IdxMgr.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_chagalls5kkdsfront_mipi_raw_tuning_so",
+    soc_specific: true,
+    installed_location: "lib64/chagalls5kkdsfront_mipi_raw_tuning.so",
+    symlink_target: "/vendor/lib64/mt6899/chagalls5kkdsfront_mipi_raw_tuning.so",
 }
 
 install_symlink {

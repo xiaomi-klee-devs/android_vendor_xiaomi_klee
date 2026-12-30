@@ -6,4 +6,3 @@ service citsensorservice  /odm/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl
     class late_start
     user system
     group system input
-    writepid /proc/sys/binder_prio/cits_sensor_pid
