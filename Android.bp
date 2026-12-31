@@ -35085,6 +35085,47 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "com.xiaomi.plugin.watermarkV2",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/camera/plugins/com.xiaomi.plugin.watermarkV2.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libcamera_metadata",
+                "libcom.xiaomi.pluginutils",
+                "libcom.xiaomi.metadatautils",
+                "libcom.xiaomi.debug",
+                "com.xiaomi.camdfx",
+                "libcamlog",
+                "libcom.xiaomi.cam.miexifmgr",
+                "libnativewindow",
+                "libui",
+                "libEGL",
+                "libGLESv3",
+                "libpendant_wrapper",
+                "libcom.xiaomi.ionutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "camera/plugins",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "com.xiaomi.plugin.hwhalproc",
     owner: "xiaomi",
     strip: {
@@ -37782,6 +37823,36 @@ cc_prebuilt_library_shared {
                 "libc",
                 "libm",
                 "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libpendant_wrapper",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libpendant_wrapper.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libMiPhotoFilter",
+                "libEGL",
+                "libGLESv3",
+                "libdl",
+                "libm",
+                "libz",
+                "libnativewindow",
+                "libvulkan",
+                "libc",
             ],
         },
     },

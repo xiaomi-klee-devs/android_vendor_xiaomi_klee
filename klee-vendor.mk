@@ -213,6 +213,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/klee/proprietary/odm/etc/camera/xiaomi/longexposurepreview.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/longexposurepreview.json \
     vendor/xiaomi/klee/proprietary/odm/etc/camera/xiaomi/manualpreview.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/manualpreview.json \
     vendor/xiaomi/klee/proprietary/odm/etc/camera/xiaomi/manualsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/manualsnapshot.json \
+    vendor/xiaomi/klee/proprietary/odm/etc/camera/xiaomi/miaplugintrimconfig.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/miaplugintrimconfig.json \
     vendor/xiaomi/klee/proprietary/odm/etc/camera/xiaomi/misensormodesettings.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/misensormodesettings.json \
     vendor/xiaomi/klee/proprietary/odm/etc/camera/xiaomi/miviphotographerconfig.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/miviphotographerconfig.json \
     vendor/xiaomi/klee/proprietary/odm/etc/camera/xiaomi/mivisettings.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/mivisettings.json \
@@ -2182,6 +2183,7 @@ PRODUCT_PACKAGES += \
     com.xiaomi.plugin.videofilter \
     com.xiaomi.plugin.warprotate \
     com.xiaomi.plugin.watermark \
+    com.xiaomi.plugin.watermarkV2 \
     com.xiaomi.plugin.hwhalproc \
     com.xiaomi.plugin.hwproc \
     com.xiaomi.plugin.hwstream \
@@ -2270,6 +2272,7 @@ PRODUCT_PACKAGES += \
     libmpbase \
     libmt_mitee \
     libpaperMode \
+    libpendant_wrapper \
     libportrait_repair_apu \
     librhytheyecare \
     libsdr2hdr \
