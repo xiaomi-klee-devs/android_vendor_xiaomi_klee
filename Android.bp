@@ -894,6 +894,37 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "com.xiaomi.xmxmessage2center",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/com.xiaomi.xmxmessage2center.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libsync",
+                "libutils",
+                "libui",
+                "libhidlbase",
+                "libprocessgroup",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libGLES_meow",
     owner: "xiaomi",
     strip: {
@@ -37495,6 +37526,34 @@ cc_prebuilt_library_shared {
                 "libc++_shared",
                 "libm",
                 "libdl",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmiocr",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libmiocr.so",
+            ],
+            shared_libs: [
+                "libneuron_runtime.8",
+                "liblog",
+                "libGLESv2",
+                "libEGL",
+                "libz",
+                "libdl",
+                "libm",
                 "libc",
             ],
         },
